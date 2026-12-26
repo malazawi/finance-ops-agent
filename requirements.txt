@@ -1,0 +1,5 @@
+pandas
+stripe
+openai
+python-dotenv
+streamlit

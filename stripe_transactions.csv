@@ -1,0 +1,6 @@
+date,type,gross,fee,net,description
+2026-12-20 17:18:10,charge,3100.0,90.2,3009.8,Payment for INV-1005
+2026-12-20 17:18:09,charge,975.25,28.58,946.67,Payment for INV-1004
+2026-12-20 17:18:09,charge,2300.0,67.0,2233.0,Payment for INV-1003
+2026-12-20 17:18:08,charge,480.5,14.23,466.27,Payment for INV-1002
+2026-12-20 17:18:07,charge,1250.0,36.55,1213.45,Payment for INV-1001
