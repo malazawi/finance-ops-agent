@@ -4,6 +4,10 @@ An AI-assisted accounts receivable workflow that reconciles Stripe payments agai
 
 Built with Python, the Stripe API (test mode), the OpenAI API, pandas, and Streamlit.
 
+![KPI summary](screenshot_kpi.png)
+
+![Draft with checker result and approval buttons](screenshot_draft.png)
+
 > All data is synthetic. Stripe runs in sandbox (test) mode with fictional customers. No real payments, clients, or company data are used.
 
 ## The business problem
