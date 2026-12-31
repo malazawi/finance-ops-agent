@@ -1,3 +1,4 @@
 .env
 __pycache__/
 *.pyc
+policy_index.json

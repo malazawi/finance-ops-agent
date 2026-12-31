@@ -1,0 +1,17 @@
+question,expected,retrieved,cited,retrieval_ok,passed,needs_review,unsupported_amounts,answer
+"Who can approve a $3,000 write-off?",10.3,"10.2, 10.3, 10.4, 6.3",10.3,True,True,False,,"A $3,000 write-off requires Controller approval, as it falls within the range of $500.01 to $5,000 [10.3]."
+Who approves a $400 write-off?,10.2,"10.3, 10.2, 10.4, 6.3",10.2,True,True,False,,A $400 write-off may be approved by the AR Manager [10.2].
+"Can we write off a $7,500 balance that is 150 days past due, and who approves it?","10.1, 10.4","10.2, 10.3, 10.1, 10.4","10.1, 10.4",True,True,False,,"No, you cannot write off a $7,500 balance because it requires CFO approval, as it exceeds $5,000 [10.4]. Additionally, it must be 120 days past due and documented collection attempts must be made [10.1]."
+A customer short paid an invoice by $18. What do we do?,5.1,"5.2, 5.3, 5.1, 5.4",5.1,True,True,False,,"A short payment under $25.00 may be written off automatically and must be logged [5.1]. Therefore, you can write off the $18 short payment."
+A customer short paid an invoice by $40. What do we do?,5.2,"5.2, 5.3, 5.1, 5.4",5.2,True,True,False,,"You must follow up with the customer within 5 business days, as the short payment is $25.00 or more [5.2]."
+A customer overpaid by $6. What happens to the extra money?,5.3,"5.3, 5.4, 5.2, 5.1",5.3,True,True,False,,An overpayment of $6.00 is kept as a credit on the customer's account [5.3].
+Can the AR Manager waive a $300 late fee?,6.3,"6.2, 6.3, 10.2, 6.4",6.3,True,True,False,,"No, the AR Manager cannot waive a $300 late fee because waivers above $250 require Controller approval [6.3]."
+"Can we offer a payment plan on a $3,000 past-due balance?",9.1,"9.1, 9.4, 9.2, 6.3",9.1,True,True,False,,"No, a payment plan is only available for past-due balances of $5,000 or more [9.1]."
+What happens when an account is 90 days past due?,7.5,"7.5, 7.6, 7.4, 6.1",7.5,True,True,False,,"At 90 days past due, the account is placed on credit hold and reviewed by the Controller [7.5]."
+Can a customer get Net 60 payment terms?,2.3,"2.2, 2.3, 2.1, 5.2",2.3,True,True,False,,"No, terms longer than Net 45 are not allowed [2.3]."
+A customer disputes an invoice 20 days after the invoice date. Is that allowed?,8.1,"8.1, 8.3, 8.2, 4.1",8.1,True,True,False,,"No, that is not allowed. Customers must raise billing disputes within 15 days of the invoice date [8.1]."
+Do late fees apply to an amount that is under dispute?,8.2,"8.2, 6.1, 6.2, 6.3",8.2,True,True,False,,"No, late fees do not apply to an amount that is under dispute, as disputed amounts are paused from collections and late fees while under review [8.2]."
+Can we accept a paper check?,3.3,"3.3, 3.2, 3.1, 5.1",3.3,True,True,False,,"No, paper checks are no longer accepted as of January 1, 2027 [3.3]."
+Unapplied cash has been sitting for 35 days. What should happen?,4.4,"4.4, 4.3, 4.1, 7.5",4.4,True,True,False,,Unapplied cash older than 30 days must be escalated to the AR Manager [4.4].
+What exchange rate do we use for invoices billed in euros?,refuse,"2.1, 4.2, 4.1, 1.1",,,True,False,,Not covered in the policy.
+What sales tax rate do we charge on invoices?,refuse,"6.3, 2.1, 6.2, 8.1",,,True,False,,Not covered in the policy.
